@@ -26,11 +26,11 @@
 r vp}+1:{00<}p1&+<
 \&>l1=?^0=?^{:&:1^|
 
-1: main(slf) -> user_main0(tp)
-2: input_int(slf,rp) -> rp(rp,e,r,n)
-3: pow_int(slf,y,x,rp) -> rp(rp,pw)
-4: sqrt(slf,x,rp) -> rp(rp,sq)
-5: user_main0(slf) -> input_int(tp,user_main1)
-6: user_main1(slf,e,r,n) -> pow_int(tp,2,n,user_main2,n)
-7: user_main2(slf,pw,n) -> sqrt(tp,n,user_main3,n)
-8: user_main3(slf,sq,n) -> exit
+ 1: init(slf) -> main0(tp)
+ 2: input_int(slf,rp) -> rp(rp,e,r,n)
+ 3: pow_int(slf,y,x,rp) -> rp(rp,pw)
+ 4: sqrt(slf,x,rp) -> rp(rp,sq)
+ 5: main0(slf) -> input_int(tp,main1)
+ 6: main1(slf,e,r,n) -> pow_int(tp,2,n,main2,n)
+ 7: main2(slf,pw,n) -> sqrt(tp,n,main3,n)
+ 8: main3(slf,sq,n) -> exit
