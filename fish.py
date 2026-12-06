@@ -1,5 +1,7 @@
 #!/usr/local/bin/python3.2
 
+# 出典：https://gist.github.com/anonymous/6392418
+
 """
 
 Python interpreter for the esoteric language ><> (pronounced /ˈfɪʃ/).
